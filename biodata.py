@@ -1,0 +1,8 @@
+name=input("Enter your name:")
+reg_no=input("enter your regno:")
+course=input("enter your course:")
+mobile_no=int(input("enter your mobile no:"))
+print("Name:",name)
+print("Reg no:",reg_no)
+print("Course:",course)
+print("Mobile no:",mobile_no)
